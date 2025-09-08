@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+todo-frontend/node_modules/
+todo-backend/node_modules/
+
+# build outputs
+dist/
+build/
+
+# misc
+.env
